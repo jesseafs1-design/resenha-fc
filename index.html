@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Resenha FC — futebol, amizade e resenha.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/escudo-oficial.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <title>Resenha FC</title>
+</head>
+<body>
+  <main class="shell">
+    <header class="brand">
+      <img src="assets/escudo-oficial.jpg" alt="Escudo oficial do Resenha Football Club">
+      <p>FUTEBOL · AMIZADE · RESENHA</p>
+    </header>
+
+    <section class="panel" id="login-panel">
+      <h1>Bem-vindo ao Resenha FC</h1>
+      <p class="muted">Entre com seu apelido e senha.</p>
+      <form id="login-form">
+        <label for="nickname">Apelido</label>
+        <input id="nickname" name="nickname" autocomplete="username" required placeholder="Seu apelido">
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Sua senha">
+        <button type="submit">Entrar</button>
+      </form>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+      <p class="footnote">Prévia inicial: autenticação e cadastro ainda precisam ser conectados ao servidor.</p>
+    </section>
+
+    <nav class="quick-links" aria-label="Áreas do aplicativo">
+      <a href="#" data-section="Jogos">Jogos</a>
+      <a href="#" data-section="Escalação">Escalação</a>
+      <a href="#" data-section="Estatísticas">Estatísticas</a>
+      <a href="#" data-section="Financeiro">Financeiro</a>
+    </nav>
+    <p id="section-message" class="muted center">As áreas serão habilitadas após a implementação do login.</p>
+    <footer>RESENHA FC · APLICATIVO OFICIAL DO TIME</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

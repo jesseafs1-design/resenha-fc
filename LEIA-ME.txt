@@ -1,0 +1,20 @@
+RESENHA FC — PRIMEIRA ESTRUTURA PWA
+
+Conteúdo:
+- index.html: tela inicial e formulário visual de login.
+- styles.css: identidade visual preta e branca.
+- app.js: interações demonstrativas.
+- manifest.webmanifest: configuração de instalação PWA.
+- service-worker.js: cache básico para abrir a estrutura offline.
+- assets/escudo-oficial.jpg: escudo enviado pelo usuário, preservado.
+
+IMPORTANTE:
+Esta é uma estrutura inicial de frontend. Não possui autenticação real, banco de dados,
+aprovação de cadastros, permissões administrativas, pagamentos ou notificações push.
+Não publique dados pessoais nem use credenciais reais nesta versão.
+
+Para testar:
+1. Hospede os arquivos em um serviço com HTTPS.
+2. Abra o endereço no navegador do celular.
+3. Use a opção "Instalar aplicativo" ou "Adicionar à tela inicial".
+4. Para uso real, implemente backend seguro e conecte o login ao banco de dados.

@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;font-family:Arial,Helvetica,sans-serif;background:#050505;color:#f5f5f5}
+body{margin:0;min-height:100vh;background:linear-gradient(180deg,#111 0%,#050505 55%)}
+.shell{width:min(100% - 32px,480px);margin:0 auto;padding:28px 0 24px}
+.brand{text-align:center;margin:0 auto 24px}
+.brand img{display:block;width:min(68vw,250px);aspect-ratio:1;object-fit:contain;margin:0 auto 12px;border-radius:50%}
+.brand p{font-size:11px;letter-spacing:3px;color:#aaa}
+.panel{border:1px solid #3a3a3a;border-radius:18px;background:#111;padding:22px;box-shadow:0 16px 45px #0008}
+h1{font-size:24px;margin:0 0 8px}
+.muted,.footnote{color:#aaa;font-size:14px;line-height:1.5}
+form{display:grid;gap:10px;margin-top:20px}
+label{font-size:13px;color:#ddd}
+input{width:100%;padding:14px;border:1px solid #555;border-radius:10px;background:#050505;color:#fff;font-size:16px}
+button{margin-top:8px;padding:14px;border:1px solid #fff;border-radius:10px;background:#fff;color:#000;font-size:16px;font-weight:700;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.message{min-height:20px;font-size:13px;color:#fff}
+.footnote{font-size:11px}
+.quick-links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}
+.quick-links a{padding:14px;text-align:center;text-decoration:none;color:#fff;border:1px solid #555;border-radius:10px;background:#171717;font-weight:600}
+.center{text-align:center}
+footer{text-align:center;margin-top:30px;color:#777;font-size:10px;letter-spacing:2px}

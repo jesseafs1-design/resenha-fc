@@ -1,0 +1,17 @@
+{
+  "name": "Resenha FC",
+  "short_name": "Resenha FC",
+  "description": "Aplicativo oficial do Resenha Football Club",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "assets/escudo-oficial.jpg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
